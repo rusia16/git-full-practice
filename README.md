@@ -18,3 +18,8 @@ Open index.html in your browser.
 ## Project Status
 
 Project is in active development.
+
+
+## Development workflow
+
+All changes must be submitted through a pull request.
