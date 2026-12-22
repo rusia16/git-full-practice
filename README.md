@@ -14,3 +14,7 @@ This project is created for practicing Git and GitHub.
 ## How to run
 
 Open index.html in your browser.
+
+## Project Status
+
+Project is in active development.
